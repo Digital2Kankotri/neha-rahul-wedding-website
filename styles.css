@@ -1662,9 +1662,19 @@ img {
   }
 
   .hero-arch-wing {
-    height: 76vh;
-    max-width: 70vw;
+    height: auto;
+    width: 56vw;
+    max-width: 56vw;
   }
+
+  .hero-arch-wing img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+  }
+
+  .hero-arch-left { left: -6%; }
+  .hero-arch-right { right: -6%; }
 
   .invite-corner-spray {
     width: 130px;
