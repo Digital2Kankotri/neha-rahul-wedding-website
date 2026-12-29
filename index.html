@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neha weds Rahul — Wedding Celebration</title>
+  <meta name="description" content="The wedding celebration of Neha & Rahul — Saturday, 20 February 2027 at The Aravalli Lake Palace, Udaipur, Rajasthan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle floating ambient rose petals canvas -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- =========================================================
+       SECTION 1: HERO — Opening Carved Palace Arch Reveal
+       ========================================================= -->
+  <section id="hero" class="hero-section">
+    <div class="hero-sticky">
+      <!-- Painted sunset sky + distant palace vista (rises smoothly as you scroll) -->
+      <div class="hero-sky-bg"></div>
+      <div class="hero-palace-layer" id="hero-palace">
+        <img src="assets/hero-palace-vista.jpg" alt="Udaipur Rajasthani Palace Vista" class="hero-palace-img" />
+      </div>
+
+      <!-- Subtle floating warm light glow behind title -->
+      <div class="hero-title-glow"></div>
+
+      <!-- Centered Wedding Typography -->
+      <div class="hero-copy" id="hero-copy">
+        <p class="hero-eyebrow">THE WEDDING CELEBRATION OF</p>
+        <h1 class="hero-name hero-name-bride">Neha</h1>
+        <p class="hero-weds">weds</p>
+        <h1 class="hero-name hero-name-groom">Rahul</h1>
+        <div class="hero-ornament" aria-hidden="true">
+          <svg viewBox="0 0 180 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 10H72M108 10H172" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.65"/>
+            <path d="M90 4C94 4 98 10 90 16C82 10 86 4 90 4Z" stroke="currentColor" stroke-width="0.9" fill="none"/>
+            <circle cx="90" cy="10" r="2" fill="currentColor" opacity="0.8"/>
+            <path d="M72 10C76 7 80 13 84 10M96 10C100 7 104 13 108 10" stroke="currentColor" stroke-width="0.85" opacity="0.7"/>
+          </svg>
+        </div>
+        <button type="button" class="hero-scroll-cue" id="scroll-enter-btn" aria-label="Scroll to enter invitation">
+          <span>SCROLL &middot; ENTER</span>
+          <svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true">
+            <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Carved Sandstone Bougainvillea Arch Wings (slide & rise into grand frame) -->
+      <div class="hero-arch-wing hero-arch-left" id="hero-arch-left" aria-hidden="true">
+        <img src="assets/hero-arch-wing.png" alt="" />
+      </div>
+      <div class="hero-arch-wing hero-arch-right" id="hero-arch-right" aria-hidden="true">
+        <img src="assets/hero-arch-wing.png" alt="" class="flip-x" />
+      </div>
+
+      <!-- Soft seamless bottom fade into Section 2 -->
+      <div class="hero-bottom-fade"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 2: "Two hearts, one journey" — Varmala Scene
+       ========================================================= -->
+  <section id="journey" class="journey-section">
+    <div class="journey-top-meta reveal-up">
+      <p>Saturday, 20 February 2027</p>
+      <p class="journey-city">Udaipur, Rajasthan</p>
+    </div>
+
+    <div class="journey-heading reveal-up" data-parallax="0.12">
+      <h2>Two hearts,<br /><em>one journey</em></h2>
+      <p class="journey-sub">and every step leads us home</p>
+    </div>
+
+    <div class="journey-artwork-wrap" data-parallax="-0.06">
+      <img src="assets/couple-varmala.jpg" alt="Neha and Rahul exchanging varmala garlands under a floral palace arch" class="journey-artwork" />
+      <div class="journey-top-blend"></div>
+      <div class="journey-bottom-blend"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 3: Ganesha & Royal Wedding Invitation Card
+       ========================================================= -->
+  <section id="invitation" class="invitation-section">
+    <div class="invite-frame-wrap reveal-up">
+      <div class="invite-card">
+        <div class="invite-inner">
+          <div class="invite-ganesh reveal-seq">
+            <img src="assets/motif-ganesh.png" alt="Lord Ganesha auspicious emblem" />
+          </div>
+
+          <p class="invite-mantra reveal-seq">॥ श्री गणेशाय नमः ॥</p>
+          <p class="invite-shloka reveal-seq">
+            वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br />
+            निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥
+          </p>
+
+          <p class="invite-blessings reveal-seq">
+            With the divine blessings of Lord Ganesha<br />
+            and our elders <span>Smt. Kamla Devi Sharma &amp; Shri Hariprasad Malhotra</span>
+          </p>
+
+          <div class="invite-divider reveal-seq" aria-hidden="true"></div>
+
+          <p class="invite-intro reveal-seq">
+            Together with their families, we joyfully invite you to<br />
+            celebrate the wedding of
+          </p>
+
+          <div class="invite-couple reveal-seq">
+            <h3 class="invite-name">Neha</h3>
+            <p class="invite-parent">daughter of Mr. Rajesh Sharma &amp; Mrs. Sunita Sharma</p>
+            <p class="invite-weds">weds</p>
+            <h3 class="invite-name">Rahul</h3>
+            <p class="invite-parent">son of Mr. Vikram Malhotra &amp; Mrs. Anjali Malhotra</p>
+          </div>
+
+          <div class="invite-date-block reveal-seq">
+            <p class="invite-date">on Saturday, 20 February 2027</p>
+            <p class="invite-venue">at The Aravalli Lake Palace, Udaipur, Rajasthan</p>
+            <p class="invite-closing">Your presence will make our celebration complete.</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="#celebrate" class="invite-join-cue">
+        <span>JOIN US</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 4: "Where love blooms" — Mango Leaves & Parrots
+       ========================================================= -->
+  <section id="blooms" class="blooms-section">
+    <div class="blooms-sticky">
+      <div class="blooms-top-blend"></div>
+      <div class="blooms-heading" id="blooms-heading">
+        <p class="blooms-date">20 &middot; 02 &middot; 2027</p>
+        <h2><em>Where love blooms</em></h2>
+      </div>
+
+      <div class="blooms-scene">
+        <img src="assets/mango-canopy.jpg" alt="Symmetrical green mango branches with golden blossoms overlooking distant palace" class="blooms-bg" />
+
+        <!-- Two Green Indian Parakeets (fade in smoothly on scroll!) -->
+        <div class="parrot-wrap parrot-left" id="parrot-left" aria-hidden="true">
+          <img src="assets/parrot.png" alt="" />
+        </div>
+        <div class="parrot-wrap parrot-right" id="parrot-right" aria-hidden="true">
+          <img src="assets/parrot.png" alt="" />
+        </div>
+      </div>
+      <div class="blooms-bottom-blend"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 5: "Come Celebrate With Us" — 6-Event Timeline
+       ========================================================= -->
+  <section id="celebrate" class="celebrate-section">
+    <div class="section-header reveal-up">
+      <h2 class="section-title">Come Celebrate <span class="script-accent">With Us</span></h2>
+      <p class="section-subtitle">Six moments, one story. We&rsquo;d love to have you with us for each of them.</p>
+    </div>
+
+    <div class="timeline-container" id="timeline">
+      <!-- Winding central beaded red-and-gold floral garland string (beads generated inside SVG!) -->
+      <svg class="timeline-string-svg" id="timeline-svg" viewBox="0 0 120 1200" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="kalavaGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#8b1830" />
+            <stop offset="50%" stop-color="#c95b3c" />
+            <stop offset="100%" stop-color="#8b1830" />
+          </linearGradient>
+        </defs>
+        <path id="timeline-path-bg" d="M60 0 C40 120, 82 220, 58 340 C34 460, 84 560, 62 680 C40 800, 80 920, 58 1040 C44 1120, 64 1170, 60 1200" fill="none" stroke="rgba(139, 24, 48, 0.16)" stroke-width="2" stroke-dasharray="4 7" />
+        <path id="timeline-path-draw" d="M60 0 C40 120, 82 220, 58 340 C34 460, 84 560, 62 680 C40 800, 80 920, 58 1040 C44 1120, 64 1170, 60 1200" fill="none" stroke="url(#kalavaGrad)" stroke-width="2.2" stroke-linecap="round" />
+        <g id="timeline-beads-group"></g>
+      </svg>
+
+      <!-- Event 1: Ring Ceremony (Card Left, Real Watercolor Art Right) -->
+      <div class="timeline-row card-left reveal-row">
+        <div class="event-card">
+          <h3>Ring Ceremony</h3>
+          <dl class="event-meta">
+            <div><dt>DATE</dt><dd>Thursday, 18 Feb</dd></div>
+            <div><dt>TIME</dt><dd>11:00 AM</dd></div>
+            <div><dt>VENUE</dt><dd>The Lake Terrace</dd></div>
+          </dl>
+        </div>
+        <div class="event-art event-art-ring">
+          <img src="assets/icon-hastmelap.png" alt="Watercolor illustration of bride and groom hands joined with mehendi, bangles and pink rose ribbon" />
+        </div>
+      </div>
+
+      <!-- Event 2: Haldi & Mehendi (Art Left, Card Right) -->
+      <div class="timeline-row card-right reveal-row">
+        <div class="event-art event-art-haldi">
+          <div class="haldi-duo">
+            <img src="assets/icon-haldi.png" alt="Brass bowl of yellow haldi turmeric paste" class="haldi-bowl" />
+            <img src="assets/icon-mehendi.png" alt="Traditional brass thali with mehendi cones and marigolds" class="mehendi-mini" />
+          </div>
+        </div>
+        <div class="event-card">
+          <h3>Haldi &amp; Mehendi</h3>
+          <dl class="event-meta">
+            <div><dt>DATE</dt><dd>Friday, 19 Feb</dd></div>
+            <div><dt>TIME</dt><dd>10:00 AM</dd></div>
+            <div><dt>VENUE</dt><dd>Courtyard Garden</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <!-- Event 3: Mayra (Card Left, Real Watercolor Arch Thali Right) -->
+      <div class="timeline-row card-left reveal-row">
+        <div class="event-card">
+          <h3>Mayra</h3>
+          <dl class="event-meta">
+            <div><dt>DATE</dt><dd>Friday, 19 Feb</dd></div>
+            <div><dt>TIME</dt><dd>4:00 PM</dd></div>
+            <div><dt>VENUE</dt><dd>Zanana Lawn</dd></div>
+          </dl>
+        </div>
+        <div class="event-art event-art-mayra">
+          <img src="assets/icon-mayra.png" alt="Watercolor royal golden thali of Indian sweets and gifts beneath a marigold-garlanded Mughal arch" />
+        </div>
+      </div>
+
+      <!-- Event 4: Sangeet (Art Left, Card Right) -->
+      <div class="timeline-row card-right reveal-row">
+        <div class="event-art event-art-sangeet">
+          <img src="assets/icon-sangeet.png" alt="Decorated Indian dholak drum wrapped in marigold garlands" />
+        </div>
+        <div class="event-card">
+          <h3>Sangeet</h3>
+          <dl class="event-meta">
+            <div><dt>DATE</dt><dd>Friday, 19 Feb</dd></div>
+            <div><dt>TIME</dt><dd>7:30 PM</dd></div>
+            <div><dt>VENUE</dt><dd>Durbar Hall</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <!-- Event 5: Wedding (Card Left, Art Right) -->
+      <div class="timeline-row card-left reveal-row">
+        <div class="event-card">
+          <h3>Wedding</h3>
+          <dl class="event-meta">
+            <div><dt>DATE</dt><dd>Saturday, 20 Feb</dd></div>
+            <div><dt>TIME</dt><dd>7:00 PM</dd></div>
+            <div><dt>VENUE</dt><dd>Palace Lawns by the Lake</dd></div>
+          </dl>
+        </div>
+        <div class="event-art event-art-wedding">
+          <img src="assets/icon-wedding.png" alt="Sacred wedding mandap with glowing havan kund fire altar and kalash" />
+        </div>
+      </div>
+
+      <!-- Event 6: Reception (Real Watercolor Gold Cloche Art Left, Card Right) -->
+      <div class="timeline-row card-right reveal-row">
+        <div class="event-art event-art-reception">
+          <img src="assets/icon-reception.png" alt="Watercolor antique gold banquet cloche platter crowned with a blooming pink rose" />
+        </div>
+        <div class="event-card">
+          <h3>Reception</h3>
+          <dl class="event-meta">
+            <div><dt>DATE</dt><dd>Sunday, 21 Feb</dd></div>
+            <div><dt>TIME</dt><dd>7:30 PM</dd></div>
+            <div><dt>VENUE</dt><dd>The Grand Ballroom</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 6: "The Two of Us" — Portraits in Floral Wreaths
+       ========================================================= -->
+  <section id="couple" class="couple-section">
+    <div class="section-header reveal-up">
+      <h2 class="section-title">The Two <span class="script-accent">of Us</span></h2>
+    </div>
+
+    <div class="couple-grid">
+      <!-- Bride: Neha -->
+      <article class="couple-profile reveal-up">
+        <div class="wreath-portrait">
+          <div class="floral-wreath" data-wreath="bride" aria-hidden="true"></div>
+          <div class="portrait-circle">
+            <img src="assets/bride-neha.jpg" alt="Portrait of Neha, the Bride" />
+          </div>
+        </div>
+        <h3 class="couple-name">Neha</h3>
+        <p class="couple-role">THE BRIDE</p>
+        <p class="couple-bio">
+          A paediatrician from Jaipur who never says no to masala chai or an old Kishore Kumar song.
+        </p>
+      </article>
+
+      <!-- Groom: Rahul -->
+      <article class="couple-profile reveal-up" style="transition-delay: 140ms">
+        <div class="wreath-portrait">
+          <div class="floral-wreath" data-wreath="groom" aria-hidden="true"></div>
+          <div class="portrait-circle">
+            <img src="assets/groom-rahul.jpg" alt="Portrait of Rahul, the Groom" />
+          </div>
+        </div>
+        <h3 class="couple-name">Rahul</h3>
+        <p class="couple-role">THE GROOM</p>
+        <p class="couple-bio">
+          An architect from Delhi who sketches on every napkin and makes the best Sunday parathas in town.
+        </p>
+      </article>
+    </div>
+
+    <blockquote class="couple-quote reveal-up">
+      &ldquo;Our families have always been at the heart of our story. Now we can&rsquo;t wait to celebrate with the people who made us who we are. Come for the rituals, stay for the dancing.&rdquo;
+      <cite>Neha &amp; Rahul</cite>
+    </blockquote>
+  </section>
+
+  <!-- =========================================================
+       SECTION 7: "Little moments, big love" — Polaroid Collage
+       ========================================================= -->
+  <section id="gallery" class="gallery-section">
+    <div class="section-header reveal-up">
+      <h2 class="section-title">Little moments, <span class="script-accent">big love</span></h2>
+    </div>
+
+    <div class="polaroid-collage" id="polaroid-collage">
+      <figure class="polaroid p-1 reveal-polaroid" data-angle="-7" data-caption="Golden mornings in the rose garden">
+        <div class="polaroid-img-wrap">
+          <img src="assets/polaroid-1.jpg" alt="Neha and Rahul smiling under a rose arch" />
+        </div>
+      </figure>
+
+      <figure class="polaroid p-2 reveal-polaroid" data-angle="4" data-caption="Quiet moments before the festivities">
+        <div class="polaroid-img-wrap">
+          <img src="assets/bride-neha.jpg" alt="Radiant portrait of Neha in crimson lehenga beneath a sandstone arch" class="focus-top" />
+        </div>
+      </figure>
+
+      <figure class="polaroid p-3 reveal-polaroid" data-angle="-5" data-caption="Where it all began: our first trip to Udaipur, 2023">
+        <div class="polaroid-img-wrap">
+          <img src="assets/udaipur-palace.jpg" alt="Sunset over Udaipur City Palace and Lake Pichola" />
+        </div>
+      </figure>
+
+      <figure class="polaroid p-4 polaroid-hero reveal-polaroid" data-angle="-1.5" data-caption="Forever begins with two rings and one promise">
+        <div class="polaroid-img-wrap">
+          <img src="assets/polaroid-4.jpg" alt="Neha and Rahul in crimson and ivory attire holding gold wedding rings" class="focus-upper" />
+        </div>
+      </figure>
+
+      <figure class="polaroid p-5 reveal-polaroid" data-angle="6" data-caption="Walking into forever, hand in hand">
+        <div class="polaroid-img-wrap">
+          <img src="assets/polaroid-5.jpg" alt="Neha and Rahul laughing and holding hands in a sunlit palace garden" class="focus-upper" />
+        </div>
+      </figure>
+
+      <figure class="polaroid p-6 reveal-polaroid" data-angle="-6" data-caption="Twilight reflections by Lake Pichola">
+        <div class="polaroid-img-wrap">
+          <img src="assets/polaroid-6.jpg" alt="Neha and Rahul on a marigold swing overlooking the illuminated Lake Palace" />
+        </div>
+      </figure>
+    </div>
+
+    <p class="gallery-caption reveal-up">Where it all began: our first trip to Udaipur, 2023</p>
+  </section>
+
+  <!-- =========================================================
+       SECTION 8: Venue Card — Scalloped Mughal Arch Frame
+       ========================================================= -->
+  <section id="venue" class="venue-section">
+    <div class="venue-arch-card reveal-up">
+      <svg class="venue-arch-bg-svg" viewBox="0 0 460 440" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <filter id="venueShadow" x="-10%" y="-10%" width="120%" height="125%">
+            <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#5d2610" flood-opacity="0.16"/>
+          </filter>
+        </defs>
+        <!-- Outer Scalloped Mughal Arch -->
+        <path filter="url(#venueShadow)"
+          d="M12 428 L12 162
+             C12 126, 36 104, 62 104
+             C68 74, 96 56, 128 60
+             C144 34, 174 22, 198 30
+             C210 14, 222 8, 230 6
+             C238 8, 250 14, 262 30
+             C286 22, 316 34, 332 60
+             C364 56, 392 74, 398 104
+             C424 104, 448 126, 448 162
+             L448 428 Z"
+          fill="#fff9ef" stroke="#b0813c" stroke-width="1.6" stroke-opacity="0.58" />
+        <!-- Delicate Inner Scalloped Hairline -->
+        <path
+          d="M22 418 L22 164
+             C22 134, 42 114, 68 114
+             C74 84, 100 68, 132 72
+             C148 48, 176 36, 200 42
+             C212 27, 223 20, 230 18
+             C237 20, 248 27, 260 42
+             C284 36, 312 48, 328 72
+             C360 68, 386 84, 392 114
+             C418 114, 438 134, 438 164
+             L438 418 Z"
+          fill="none" stroke="#6b1026" stroke-width="0.9" stroke-opacity="0.22" />
+      </svg>
+      <div class="venue-arch-inner">
+        <p class="venue-eyebrow">THE VENUE</p>
+        <h2 class="venue-title">The Aravalli<br />Lake Palace</h2>
+        <div class="venue-divider" aria-hidden="true"><span></span></div>
+        <p class="venue-address">Lake Pichola Road, Udaipur<br />Rajasthan 313001</p>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Lake+Pichola+Road+Udaipur+Rajasthan+313001"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-wine"
+        >
+          Get directions
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 9: "Will you join us?" — WhatsApp RSVP Form
+       ========================================================= -->
+  <section id="rsvp" class="rsvp-section">
+    <div class="section-header reveal-up">
+      <h2 class="section-title">Will you <span class="script-accent">join us?</span></h2>
+      <p class="section-subtitle">Kindly respond by 20 January 2027</p>
+    </div>
+
+    <form id="rsvp-form" class="rsvp-card reveal-up" novalidate>
+      <div class="form-group">
+        <label for="rsvp-name">YOUR NAME</label>
+        <input type="text" id="rsvp-name" name="name" placeholder="Enter your full name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="rsvp-contact">PHONE OR EMAIL</label>
+        <input type="text" id="rsvp-contact" name="contact" placeholder="+91 98765 43210 or email" />
+      </div>
+
+      <div class="form-group">
+        <span class="field-label">WILL YOU ATTEND?</span>
+        <div class="attend-toggle" role="radiogroup" aria-label="Will you attend?">
+          <button type="button" class="pill-btn active" data-attend="Joyfully Accepts" aria-pressed="true">
+            JOYFULLY ACCEPTS
+          </button>
+          <button type="button" class="pill-btn" data-attend="Regretfully Declines" aria-pressed="false">
+            REGRETFULLY DECLINES
+          </button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="rsvp-guests">NUMBER OF GUESTS</label>
+        <select id="rsvp-guests" name="guests">
+          <option value="1">1</option>
+          <option value="2" selected>2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+        </select>
+      </div>
+
+      <div class="form-group" id="events-group">
+        <span class="field-label">WHICH EVENTS? (OPTIONAL)</span>
+        <div class="event-chips">
+          <button type="button" class="chip-btn active" data-event="Ring Ceremony" aria-pressed="true">RING CEREMONY</button>
+          <button type="button" class="chip-btn active" data-event="Haldi & Mehendi" aria-pressed="true">HALDI &amp; MEHENDI</button>
+          <button type="button" class="chip-btn active" data-event="Mayra" aria-pressed="true">MAYRA</button>
+          <button type="button" class="chip-btn active" data-event="Sangeet" aria-pressed="true">SANGEET</button>
+          <button type="button" class="chip-btn active" data-event="Wedding" aria-pressed="true">WEDDING</button>
+          <button type="button" class="chip-btn active" data-event="Reception" aria-pressed="true">RECEPTION</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="rsvp-note">A NOTE FOR THE COUPLE</label>
+        <textarea id="rsvp-note" name="note" rows="3" placeholder="Share your wishes or any dietary preferences..."></textarea>
+      </div>
+
+      <button type="submit" class="btn-whatsapp">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0 0 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.58.17.29.75 1.23 1.61 1.99 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+        </svg>
+        Send via WhatsApp
+      </button>
+
+      <p class="rsvp-helper">Opens WhatsApp with your answers filled in, ready to send.</p>
+      <p class="rsvp-feedback" id="rsvp-feedback" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <!-- =========================================================
+       SECTION 10: Countdown, Fireworks & Royal Baraat Footer
+       ========================================================= -->
+  <footer id="celebration-footer" class="night-footer">
+    <!-- Seamless honey-gold into deep royal plum sky gradient -->
+    <div class="footer-transition-blend"></div>
+    <!-- Softly masked Udaipur palace skyline behind BOTH fireworks and baraat! -->
+    <div class="baraat-palace-photo" aria-hidden="true"></div>
+
+    <!-- Live Canvas Fireworks Layer (above masked palace, behind text & baraat) -->
+    <canvas id="fireworks-canvas" aria-hidden="true"></canvas>
+
+    <!-- Countdown & Closing Title -->
+    <div class="footer-content">
+      <div class="countdown-grid" id="countdown">
+        <div class="cd-item">
+          <span class="cd-num" id="cd-days">53</span>
+          <span class="cd-label">DAYS</span>
+        </div>
+        <div class="cd-item">
+          <span class="cd-num" id="cd-hours">00</span>
+          <span class="cd-label">HOURS</span>
+        </div>
+        <div class="cd-item">
+          <span class="cd-num" id="cd-mins">00</span>
+          <span class="cd-label">MINUTES</span>
+        </div>
+        <div class="cd-item">
+          <span class="cd-num" id="cd-secs">00</span>
+          <span class="cd-label">SECONDS</span>
+        </div>
+      </div>
+
+      <h2 class="footer-title">See You at the Celebration</h2>
+      <p class="footer-date">Saturday, 20 February 2027</p>
+    </div>
+
+    <!-- Illuminated Watercolor Baraat Procession on Grounded Twilight Ghat -->
+    <div class="baraat-stage" aria-hidden="true">
+      <div class="baraat-horizon-glow"></div>
+      <div class="baraat-ground-band"></div>
+
+      <!-- Real Hand-Painted Royal Musicians & Ceremonial White Horse Procession -->
+      <div class="baraat-procession" id="baraat-procession">
+        <div class="baraat-unit baraat-shehnai">
+          <span class="mashal-orb orb-left"></span>
+          <img src="assets/shehnai-gold.png" alt="" />
+        </div>
+        <div class="baraat-unit baraat-musicians">
+          <span class="mashal-orb orb-mid"></span>
+          <img src="assets/musicians-maroon.png" alt="" />
+        </div>
+        <div class="baraat-unit baraat-horse">
+          <span class="mashal-orb orb-horse"></span>
+          <img src="assets/icon-jaan.png" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-credit">
+      <p>Neha &amp; Rahul &middot; 20 February 2027 &middot; Udaipur</p>
+    </div>
+  </footer>
+
+  <!-- Polaroid Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+    <div class="lightbox-frame">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
